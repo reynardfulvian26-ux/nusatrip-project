@@ -1,0 +1,765 @@
+[
+ {
+  "id": 1,
+  "nama": "Labuan Bajo Phinisi",
+  "destinasi": "Labuan Bajo",
+  "provinsi": "Nusa Tenggara Timur",
+  "kategori": "bahari",
+  "harga": 3850000,
+  "durasi_hari": 3,
+  "titik_kumpul": "Bandara Komodo",
+  "kuota": 16,
+  "deskripsi": "Menginap di kapal phinisi, menyusuri Pulau Padar dan Taman Nasional Komodo.",
+  "itinerary": [
+   "Naik kapal, Pulau Kelor, sunset Kalong",
+   "Trekking Padar, Pink Beach, Pulau Komodo",
+   "Manta Point, Pulau Kanawa, kembali"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 2,
+  "nama": "Raja Ampat Piaynemo",
+  "destinasi": "Raja Ampat",
+  "provinsi": "Papua Barat Daya",
+  "kategori": "bahari",
+  "harga": 7900000,
+  "durasi_hari": 4,
+  "titik_kumpul": "Pelabuhan Waisai",
+  "kuota": 12,
+  "deskripsi": "Gugusan karst Piaynemo dan snorkeling di salah satu perairan terkaya di dunia.",
+  "itinerary": [
+   "Tiba di Waisai, desa Arborek",
+   "Piaynemo dan Telaga Bintang",
+   "Pasir Timbul, Friwen, snorkeling",
+   "Pasar Waisai, kepulangan"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 3,
+  "nama": "Karimunjawa Santai",
+  "destinasi": "Karimunjawa",
+  "provinsi": "Jawa Tengah",
+  "kategori": "bahari",
+  "harga": 1250000,
+  "durasi_hari": 3,
+  "titik_kumpul": "Pelabuhan Kartini Jepara",
+  "kuota": 20,
+  "deskripsi": "Island hopping, snorkeling, dan ikan bakar di tepi pantai.",
+  "itinerary": [
+   "Menyeberang, sunset Bukit Love",
+   "Island hopping dan snorkeling",
+   "Mangrove, oleh-oleh, kembali"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 4,
+  "nama": "Derawan Ubur-Ubur",
+  "destinasi": "Kepulauan Derawan",
+  "provinsi": "Kalimantan Timur",
+  "kategori": "bahari",
+  "harga": 3400000,
+  "durasi_hari": 4,
+  "titik_kumpul": "Bandara Kalimarau Berau",
+  "kuota": 14,
+  "deskripsi": "Berenang bersama ubur-ubur tanpa sengat di Kakaban dan melihat penyu.",
+  "itinerary": [
+   "Perjalanan ke Derawan",
+   "Maratua dan Kakaban",
+   "Sangalaki dan penyu",
+   "Kembali ke Berau"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 5,
+  "nama": "Pahawang Sehari",
+  "destinasi": "Pulau Pahawang",
+  "provinsi": "Lampung",
+  "kategori": "bahari",
+  "harga": 375000,
+  "durasi_hari": 1,
+  "titik_kumpul": "Dermaga Ketapang",
+  "kuota": 30,
+  "deskripsi": "Trip sehari snorkeling di spot Nemo, cocok untuk pemula.",
+  "itinerary": [
+   "Menyeberang, snorkeling tiga spot, makan siang, kembali"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Pemandu",
+   "Tiket masuk",
+   "Makan siang",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 6,
+  "nama": "Bromo Sunrise",
+  "destinasi": "Gunung Bromo",
+  "provinsi": "Jawa Timur",
+  "kategori": "pegunungan",
+  "harga": 485000,
+  "durasi_hari": 2,
+  "titik_kumpul": "Stasiun Malang",
+  "kuota": 24,
+  "deskripsi": "Naik jeep mengejar matahari terbit di Penanjakan lalu ke kawah.",
+  "itinerary": [
+   "Berangkat tengah malam dari Malang",
+   "Penanjakan, lautan pasir, kawah, Bukit Teletubbies"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 7,
+  "nama": "Rinjani Sembalun",
+  "destinasi": "Gunung Rinjani",
+  "provinsi": "Nusa Tenggara Barat",
+  "kategori": "pegunungan",
+  "harga": 2750000,
+  "durasi_hari": 3,
+  "titik_kumpul": "Desa Sembalun",
+  "kuota": 12,
+  "deskripsi": "Pendakian dengan porter menuju puncak 3.726 mdpl dan Danau Segara Anak.",
+  "itinerary": [
+   "Sembalun ke Plawangan",
+   "Summit lalu turun ke danau",
+   "Turun via Senaru"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 8,
+  "nama": "Prau Dieng",
+  "destinasi": "Dataran Tinggi Dieng",
+  "provinsi": "Jawa Tengah",
+  "kategori": "pegunungan",
+  "harga": 550000,
+  "durasi_hari": 2,
+  "titik_kumpul": "Terminal Wonosobo",
+  "kuota": 25,
+  "deskripsi": "Pendakian ringan dengan panorama Sindoro dan Sumbing saat fajar.",
+  "itinerary": [
+   "Kawah Sikidang, mendaki Prau, berkemah",
+   "Sunrise, Telaga Warna, kembali"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 9,
+  "nama": "Kerinci Atap Sumatra",
+  "destinasi": "Gunung Kerinci",
+  "provinsi": "Jambi",
+  "kategori": "pegunungan",
+  "harga": 2950000,
+  "durasi_hari": 4,
+  "titik_kumpul": "Bandara Depati Parbo",
+  "kuota": 10,
+  "deskripsi": "Gunung api tertinggi di Indonesia untuk pendaki berpengalaman.",
+  "itinerary": [
+   "Menuju Kersik Tuo",
+   "Pendakian ke Shelter 2",
+   "Summit dan turun",
+   "Kebun teh, kepulangan"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 10,
+  "nama": "Papandayan Camping",
+  "destinasi": "Gunung Papandayan",
+  "provinsi": "Jawa Barat",
+  "kategori": "pegunungan",
+  "harga": 425000,
+  "durasi_hari": 2,
+  "titik_kumpul": "Terminal Guntur Garut",
+  "kuota": 25,
+  "deskripsi": "Jalur ramah pemula melewati kawah dan Hutan Mati.",
+  "itinerary": [
+   "Kawah, trekking ke Pondok Saladah, berkemah",
+   "Hutan Mati, Tegal Alun, turun"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 11,
+  "nama": "Borobudur Prambanan",
+  "destinasi": "Yogyakarta",
+  "provinsi": "DI Yogyakarta",
+  "kategori": "budaya",
+  "harga": 890000,
+  "durasi_hari": 2,
+  "titik_kumpul": "Stasiun Tugu",
+  "kuota": 25,
+  "deskripsi": "Dua candi warisan dunia dengan pemandu sejarah.",
+  "itinerary": [
+   "Borobudur, Mendut, Malioboro",
+   "Prambanan, Keraton, Taman Sari"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 12,
+  "nama": "Toraja Leluhur",
+  "destinasi": "Tana Toraja",
+  "provinsi": "Sulawesi Selatan",
+  "kategori": "budaya",
+  "harga": 2650000,
+  "durasi_hari": 4,
+  "titik_kumpul": "Bandara Sultan Hasanuddin",
+  "kuota": 16,
+  "deskripsi": "Rumah Tongkonan, makam tebing, dan tradisi masyarakat Toraja.",
+  "itinerary": [
+   "Perjalanan Makassar ke Toraja",
+   "Kete Kesu dan Londa",
+   "Batutumonga dan pasar lokal",
+   "Kembali ke Makassar"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 13,
+  "nama": "Baduy Dalam",
+  "destinasi": "Desa Kanekes",
+  "provinsi": "Banten",
+  "kategori": "budaya",
+  "harga": 350000,
+  "durasi_hari": 2,
+  "titik_kumpul": "Stasiun Rangkasbitung",
+  "kuota": 20,
+  "deskripsi": "Berjalan kaki dan menginap bersama warga, mengikuti aturan adat.",
+  "itinerary": [
+   "Trekking dari Ciboleger, menginap di rumah warga",
+   "Jembatan akar, kembali"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 14,
+  "nama": "Ubud Warisan Bali",
+  "destinasi": "Ubud",
+  "provinsi": "Bali",
+  "kategori": "budaya",
+  "harga": 1650000,
+  "durasi_hari": 3,
+  "titik_kumpul": "Bandara Ngurah Rai",
+  "kuota": 18,
+  "deskripsi": "Pura, sawah Jatiluwih, tari tradisional, dan kelas memasak.",
+  "itinerary": [
+   "Tirta Empul dan Tegallalang",
+   "Jatiluwih dan Taman Ayun",
+   "Kelas memasak, pertunjukan tari"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 15,
+  "nama": "Trowulan Majapahit",
+  "destinasi": "Trowulan",
+  "provinsi": "Jawa Timur",
+  "kategori": "budaya",
+  "harga": 325000,
+  "durasi_hari": 1,
+  "titik_kumpul": "Stasiun Mojokerto",
+  "kuota": 30,
+  "deskripsi": "Menelusuri jejak ibu kota Majapahit dalam sehari.",
+  "itinerary": [
+   "Museum Trowulan, Candi Tikus, Bajang Ratu, Maha Vihara"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Pemandu",
+   "Tiket masuk",
+   "Makan siang",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 16,
+  "nama": "Green Canyon Body Rafting",
+  "destinasi": "Pangandaran",
+  "provinsi": "Jawa Barat",
+  "kategori": "petualangan",
+  "harga": 575000,
+  "durasi_hari": 2,
+  "titik_kumpul": "Terminal Pangandaran",
+  "kuota": 20,
+  "deskripsi": "Mengarungi sungai berair toska di antara tebing dengan pelampung.",
+  "itinerary": [
+   "Cagar alam Pananjung",
+   "Body rafting Green Canyon, Batu Karas"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 17,
+  "nama": "Arung Jeram Citatih",
+  "destinasi": "Sukabumi",
+  "provinsi": "Jawa Barat",
+  "kategori": "petualangan",
+  "harga": 395000,
+  "durasi_hari": 1,
+  "titik_kumpul": "Stasiun Cibadak",
+  "kuota": 32,
+  "deskripsi": "Rafting kelas III dengan pemandu dan perlengkapan keselamatan.",
+  "itinerary": [
+   "Briefing, arung jeram 12 km, makan siang"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Pemandu",
+   "Tiket masuk",
+   "Makan siang",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 18,
+  "nama": "Gua Pindul Jomblang",
+  "destinasi": "Gunungkidul",
+  "provinsi": "DI Yogyakarta",
+  "kategori": "petualangan",
+  "harga": 950000,
+  "durasi_hari": 2,
+  "titik_kumpul": "Stasiun Tugu",
+  "kuota": 16,
+  "deskripsi": "Cave tubing Pindul dan turun tali menuju cahaya surga Jomblang.",
+  "itinerary": [
+   "Cave tubing Pindul dan Sungai Oyo",
+   "Vertical caving Jomblang"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 19,
+  "nama": "Ijen Blue Fire",
+  "destinasi": "Kawah Ijen",
+  "provinsi": "Jawa Timur",
+  "kategori": "petualangan",
+  "harga": 465000,
+  "durasi_hari": 2,
+  "titik_kumpul": "Stasiun Ketapang",
+  "kuota": 24,
+  "deskripsi": "Pendakian dini hari melihat api biru dan danau kawah.",
+  "itinerary": [
+   "Tiba di Banyuwangi, istirahat",
+   "Pendakian Ijen, blue fire, sunrise"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 20,
+  "nama": "Loksado Bamboo Rafting",
+  "destinasi": "Loksado",
+  "provinsi": "Kalimantan Selatan",
+  "kategori": "petualangan",
+  "harga": 1450000,
+  "durasi_hari": 3,
+  "titik_kumpul": "Bandara Syamsudin Noor",
+  "kuota": 14,
+  "deskripsi": "Menyusuri sungai Amandit dengan rakit bambu di Pegunungan Meratus.",
+  "itinerary": [
+   "Perjalanan ke Loksado",
+   "Bamboo rafting dan air terjun Haratai",
+   "Pasar terapung, kepulangan"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 21,
+  "nama": "Sumba Savana",
+  "destinasi": "Pulau Sumba",
+  "provinsi": "Nusa Tenggara Timur",
+  "kategori": "alam",
+  "harga": 4250000,
+  "durasi_hari": 4,
+  "titik_kumpul": "Bandara Tambolaka",
+  "kuota": 14,
+  "deskripsi": "Bukit savana, air terjun, dan kampung adat di Sumba.",
+  "itinerary": [
+   "Danau Weekuri dan Mandorak",
+   "Kampung Ratenggaro, Lapopu",
+   "Bukit Wairinding, Tanggedu",
+   "Pantai Walakiri, kepulangan"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 22,
+  "nama": "Danau Toba Samosir",
+  "destinasi": "Danau Toba",
+  "provinsi": "Sumatera Utara",
+  "kategori": "alam",
+  "harga": 1850000,
+  "durasi_hari": 3,
+  "titik_kumpul": "Bandara Silangit",
+  "kuota": 20,
+  "deskripsi": "Menyeberang ke Samosir dan menikmati kaldera dari perbukitan.",
+  "itinerary": [
+   "Parapat ke Tuktuk",
+   "Tomok, Huta Siallagan, Bukit Holbung",
+   "Air terjun Sipiso-piso, kembali"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 23,
+  "nama": "Tanjung Puting Klotok",
+  "destinasi": "Tanjung Puting",
+  "provinsi": "Kalimantan Tengah",
+  "kategori": "alam",
+  "harga": 3950000,
+  "durasi_hari": 3,
+  "titik_kumpul": "Bandara Iskandar",
+  "kuota": 10,
+  "deskripsi": "Hidup di perahu klotok dan bertemu orangutan di habitat aslinya.",
+  "itinerary": [
+   "Naik klotok, Tanjung Harapan",
+   "Pondok Tanggui dan Camp Leakey",
+   "Susur sungai, kepulangan"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 24,
+  "nama": "Wakatobi Hijau Biru",
+  "destinasi": "Wakatobi",
+  "provinsi": "Sulawesi Tenggara",
+  "kategori": "alam",
+  "harga": 4600000,
+  "durasi_hari": 4,
+  "titik_kumpul": "Bandara Matahora",
+  "kuota": 12,
+  "deskripsi": "Kehidupan laut, desa Bajo, dan hutan pesisir Wangi-Wangi.",
+  "itinerary": [
+   "Tiba, pantai Waha",
+   "Snorkeling Hoga",
+   "Desa Bajo Mola",
+   "Kepulangan"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 25,
+  "nama": "Belitung Granit",
+  "destinasi": "Belitung",
+  "provinsi": "Bangka Belitung",
+  "kategori": "alam",
+  "harga": 1750000,
+  "durasi_hari": 3,
+  "titik_kumpul": "Bandara Hanandjoeddin",
+  "kuota": 22,
+  "deskripsi": "Batu granit raksasa, mercusuar Lengkuas, dan danau kaolin.",
+  "itinerary": [
+   "Danau Kaolin, Tanjung Tinggi",
+   "Island hopping Lengkuas",
+   "Museum Kata, kepulangan"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 26,
+  "nama": "Nusa Penida Slow",
+  "destinasi": "Nusa Penida",
+  "provinsi": "Bali",
+  "kategori": "relaksasi",
+  "harga": 1450000,
+  "durasi_hari": 3,
+  "titik_kumpul": "Pelabuhan Sanur",
+  "kuota": 16,
+  "deskripsi": "Tebing Kelingking dan sore santai tanpa jadwal padat.",
+  "itinerary": [
+   "Menyeberang, Crystal Bay",
+   "Kelingking dan Broken Beach",
+   "Pagi bebas, kembali"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 27,
+  "nama": "Gili Trawangan Tenang",
+  "destinasi": "Gili Trawangan",
+  "provinsi": "Nusa Tenggara Barat",
+  "kategori": "relaksasi",
+  "harga": 1950000,
+  "durasi_hari": 3,
+  "titik_kumpul": "Bandara Lombok",
+  "kuota": 16,
+  "deskripsi": "Pulau tanpa kendaraan bermotor, bersepeda dan yoga pagi.",
+  "itinerary": [
+   "Menyeberang, sunset",
+   "Yoga, snorkeling santai",
+   "Bersepeda, kepulangan"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 28,
+  "nama": "Ciwidey Air Panas",
+  "destinasi": "Ciwidey",
+  "provinsi": "Jawa Barat",
+  "kategori": "relaksasi",
+  "harga": 450000,
+  "durasi_hari": 1,
+  "titik_kumpul": "Stasiun Bandung",
+  "kuota": 30,
+  "deskripsi": "Kawah Putih, kebun teh, dan berendam air panas.",
+  "itinerary": [
+   "Kawah Putih, Rancabali, pemandian air panas"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Pemandu",
+   "Tiket masuk",
+   "Makan siang",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 29,
+  "nama": "Lembah Harau Retreat",
+  "destinasi": "Lembah Harau",
+  "provinsi": "Sumatera Barat",
+  "kategori": "relaksasi",
+  "harga": 1550000,
+  "durasi_hari": 3,
+  "titik_kumpul": "Bandara Minangkabau",
+  "kuota": 15,
+  "deskripsi": "Menginap di homestay di bawah tebing dan sawah.",
+  "itinerary": [
+   "Perjalanan ke Harau",
+   "Jalan sawah dan air terjun",
+   "Bukittinggi, kepulangan"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Penginapan",
+   "Makan sesuai jadwal",
+   "Pemandu",
+   "Tiket masuk",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ },
+ {
+  "id": 30,
+  "nama": "Parangtritis Senja",
+  "destinasi": "Pantai Selatan Yogyakarta",
+  "provinsi": "DI Yogyakarta",
+  "kategori": "relaksasi",
+  "harga": 275000,
+  "durasi_hari": 1,
+  "titik_kumpul": "Stasiun Tugu",
+  "kuota": 30,
+  "deskripsi": "Gumuk pasir, sandboarding, dan matahari terbenam.",
+  "itinerary": [
+   "Gumuk Pasir, Parangtritis, makan malam seafood"
+  ],
+  "fasilitas": [
+   "Transportasi lokal",
+   "Pemandu",
+   "Tiket masuk",
+   "Makan siang",
+   "Dokumentasi"
+  ],
+  "foto_url": null
+ }
+]

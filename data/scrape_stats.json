@@ -1,0 +1,26 @@
+{
+  "mentah": 215,
+  "duplikat": 0,
+  "tidak_lengkap": 0,
+  "bukan_wisata": 140,
+  "bersih": 75,
+  "masuk_database": 35,
+  "sumber": {
+    "detikTravel": {
+      "berhasil": 100,
+      "gagal": 0
+    },
+    "CNBC Indonesia": {
+      "berhasil": 100,
+      "gagal": 0
+    },
+    "Kompas Travel": {
+      "berhasil": 15,
+      "gagal": 0
+    },
+    "Pesona Indonesia": {
+      "berhasil": 0,
+      "gagal": 1
+    }
+  }
+}

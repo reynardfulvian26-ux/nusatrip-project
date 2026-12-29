@@ -1,0 +1,6 @@
+[
+ {"sumber": "detikTravel", "tipe": "rss", "url": "https://travel.detik.com/rss"},
+ {"sumber": "CNBC Indonesia", "tipe": "rss", "url": "https://www.cnbcindonesia.com/lifestyle/rss"},
+ {"sumber": "Kompas Travel", "tipe": "html", "url": "https://travel.kompas.com/", "pola_link": "travel.kompas.com/read/"},
+ {"sumber": "Kompas Travel", "tipe": "html", "url": "https://travel.kompas.com/", "pola_link": "travel.kompas.com/read/"}
+]

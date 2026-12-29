@@ -1,0 +1,6 @@
+.env
+.venv
+venv
+app/node_modules
+data/faces
+data/*.db
